@@ -15,6 +15,13 @@
 
 # 基本
 
+## 禁用selinux
+
+```
+sudo vi /etc/sysconfig/selinux
+```
+Then change the directive SELinux=enforcing to SELinux=disabled Reboot server.
+
 ## 获取 root 用户
 
 本地执行
